@@ -1,7 +1,7 @@
-# Resources
-## Smart contract's addresses
 
-### Mainnet
+# Smart contract's addresses
+
+## Mainnet
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
 | TutellusERC20 | 0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d | [URL](https://polygonscan.com/address/0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d) |
@@ -16,7 +16,7 @@
 | TutellusFarming | 0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b | [URL](https://polygonscan.com/address/0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b) |
 | SushiPool | 0x5d9ac8993b714df01d079d1b5b0b592e579ca099| [URL](https://polygonscan.com/address/0x5d9ac8993b714df01d079d1b5b0b592e579ca099) |
 
-### Testnet
+## Testnet
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
 | TutellusERC20 | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
@@ -28,27 +28,27 @@
 | TutellusStaking | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
 | TutellusFarming | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
 
-## Subgraph
+# Subgraph
 
-### Mainnet
+## Mainnet
 
-* URL(own-graph-node): https://graph-polygon.tutellus.io/subgraphs/name/Tutellus/tutellus
-* URL(hosted-service): https://api.thegraph.com/subgraphs/name/tutellus/tutellus
+* URL (own-graph-node): https://graph-polygon.tutellus.io/subgraphs/name/Tutellus/tutellus
+* URL (hosted-service): https://api.thegraph.com/subgraphs/name/tutellus/tutellus
 
-### Testnet
+## Testnet
 
-* URL(own-graph-node): none
-* URL(hosted-service): pending
+* URL (own-graph-node): none
+* URL (hosted-service): pending
 
 * Queries: [Postman collection](https://www.postman.com/gperezalba/workspace/subgraph-queries/collection/3556275-52e94937-ff77-4bea-b79e-c2ebc23dcb35)
 
-## RPCs
+# RPCs
 
-### Mainnet
+## Mainnet
 
 * https://rpc-mumbai.maticvigil.com
-* (Alchemy) https://polygon-mainnet.g.alchemy.com/v2/<apikey>
+* (Alchemy) https://polygon-mainnet.g.alchemy.com/v2/ + <apikey>
 
-### Testnet
+## Testnet
 
 * https://rpc-mumbai.maticvigil.com
