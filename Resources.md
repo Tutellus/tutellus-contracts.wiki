@@ -28,21 +28,6 @@
 | TutellusStaking | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
 | TutellusFarming | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
 
-# Subgraph
-
-## Mainnet
-
-* URL (own-graph-node): https://graph-polygon.tutellus.io/subgraphs/name/Tutellus/tutellus
-* URL (hosted-service): https://api.thegraph.com/subgraphs/name/tutellus/tutellus
-
-## Testnet
-
-* URL (own-graph-node): none
-* URL (hosted-service): pending
-
-### Queries
-* URL: [Postman collection](https://www.postman.com/gperezalba/workspace/subgraph-queries/collection/3556275-52e94937-ff77-4bea-b79e-c2ebc23dcb35)
-
 # RPCs
 
 ## Mainnet
