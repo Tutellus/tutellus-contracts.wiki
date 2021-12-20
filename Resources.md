@@ -40,7 +40,8 @@
 * URL (own-graph-node): none
 * URL (hosted-service): pending
 
-* Queries: [Postman collection](https://www.postman.com/gperezalba/workspace/subgraph-queries/collection/3556275-52e94937-ff77-4bea-b79e-c2ebc23dcb35)
+### Queries
+* URL: [Postman collection](https://www.postman.com/gperezalba/workspace/subgraph-queries/collection/3556275-52e94937-ff77-4bea-b79e-c2ebc23dcb35)
 
 # RPCs
 
