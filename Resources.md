@@ -32,7 +32,7 @@
 
 ## Mainnet
 
-* https://rpc-mumbai.maticvigil.com
+* https://rpc-mainnet.maticvigil.com
 * (Alchemy) https://polygon-mainnet.g.alchemy.com/v2/ + API_KEY
 
 ## Testnet
