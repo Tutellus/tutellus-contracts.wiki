@@ -16,7 +16,7 @@
 | TutellusFarming | 0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b | [URL](https://polygonscan.com/address/0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b) |
 | SushiPool | 0x5d9ac8993b714df01d079d1b5b0b592e579ca099| [URL](https://polygonscan.com/address/0x5d9ac8993b714df01d079d1b5b0b592e579ca099) |
 
-## Testnet
+## Testnet (Rinkeby)
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
 | TutellusERC20 | 0x0E06483c44364596e3112390b1105Bb248bc5BCD | [URL](https://polygonscan.com/address/0x0E06483c44364596e3112390b1105Bb248bc5BCD) |
@@ -34,7 +34,7 @@
 | UniswapFactory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://polygonscan.com/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
 | UniswapRouter | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://polygonscan.com/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
 
-# Mnemonic
+# Mnemonic (Testnet accounts)
 
 velvet make enroll update globe soccer bunker absurd palm summer venue make
 
