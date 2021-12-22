@@ -36,7 +36,7 @@
 
 # Mnemonic
 
-velvet make enroll update globe soccer bunker absurd palm summer venue make |
+velvet make enroll update globe soccer bunker absurd palm summer venue make
 
 # RPCs
 
