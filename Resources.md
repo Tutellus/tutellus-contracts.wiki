@@ -19,14 +19,21 @@
 ## Testnet
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
-| TutellusERC20 | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
-| TutellusRoleManager | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
-| TutellusDeployer | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
-| TutellusClientsVault | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
-| TutellusRewardsVault | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
-| TutellusHoldersVault | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
-| TutellusStaking | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
-| TutellusFarming | 0x | [URL](https://mumbai.polygonscan.com/address/0xff22373340A43CB4b4Ef9697a65f6e19c1F7c892) |
+| TutellusERC20 | 0x0E06483c44364596e3112390b1105Bb248bc5BCD | [URL](https://polygonscan.com/address/0x0E06483c44364596e3112390b1105Bb248bc5BCD) |
+| TutellusRoleManager | 0x1E625e9b39f68B35f4626be042f6EB1aF183a155 | [URL](https://polygonscan.com/address/0x1E625e9b39f68B35f4626be042f6EB1aF183a155) |
+| TutellusDeployer | 0x7bcd9C84aD778cd0Dca290DE470DC1ecB8765FE3  | [URL](https://polygonscan.com/address/0x7bcd9C84aD778cd0Dca290DE470DC1ecB8765FE3) |
+| TutellusClientsVault | 0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23 | [URL](https://polygonscan.com/address/0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23) |
+| TutellusRewardsVault | 0xA9cc2c221FbbC545328b05E5f6CA1102e00329EB | [URL](https://polygonscan.com/address/0xA9cc2c221FbbC545328b05E5f6CA1102e00329EB) |
+| TutellusHoldersVault | 0x1589C183C84c8D61aBD871F184ddfBfaF0c2983E | [URL](https://polygonscan.com/address/0x1589C183C84c8D61aBD871F184ddfBfaF0c2983E) |
+| TutellusTreasuryVault | 0xb11BFb4855F47f5e062A6Fb3229091c5a2bfBe7C | [URL](https://polygonscan.com/address/0xb11BFb4855F47f5e062A6Fb3229091c5a2bfBe7C) |
+| TutellusTeamVault | 0xEfAe204c41775384c9D59617312A616Eca24d40f | [URL](https://polygonscan.com/address/0xEfAe204c41775384c9D59617312A616Eca24d40f) |
+| TutellusStaking | 0x86950F8b1990bE2bb1e7af1d027EFe1af20efCaE | [URL](https://polygonscan.com/address/0x86950F8b1990bE2bb1e7af1d027EFe1af20efCaE) |
+| TutellusFarming | 0xD3762d05890D56c8F67242F053a20E7c823e5bfd | [URL](https://polygonscan.com/address/0xD3762d05890D56c8F67242F053a20E7c823e5bfd) |
+| SushiPool | 0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4 | [URL](https://polygonscan.com/address/0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4) |
+| WETH | 0xc778417E063141139Fce010982780140Aa0cD5Ab | [URL](https://polygonscan.com/address/0xc778417E063141139Fce010982780140Aa0cD5Ab) |
+| UniswapFactory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://polygonscan.com/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
+| UniswapRouter | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://polygonscan.com/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
+| Mnemonic | velvet make enroll update globe soccer bunker absurd palm summer venue make |
 
 # RPCs
 
