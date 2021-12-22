@@ -35,8 +35,8 @@
 | UniswapRouter | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://polygonscan.com/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
 
 # Mnemonic
-| --- | --- |
-| Mnemonic | velvet make enroll update globe soccer bunker absurd palm summer venue make |
+
+velvet make enroll update globe soccer bunker absurd palm summer venue make |
 
 # RPCs
 
