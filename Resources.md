@@ -21,7 +21,7 @@
 | --- | --- | --- |
 | TutellusManager | 0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45 | [URL](https://rinkeby.etherscan.io/address/0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45) |
 | TutellusERC20 | 0x0E06483c44364596e3112390b1105Bb248bc5BCD | [URL](https://rinkeby.etherscan.io/address/0x0E06483c44364596e3112390b1105Bb248bc5BCD) |
-| TutellusEnergy | 0xE39f3750Da04c974EDB38D7DD854dc809231c21b | [URL](https://rinkeby.etherscan.io/address/0xE39f3750Da04c974EDB38D7DD854dc809231c21b) |
+| TutellusEnergy | 0x968a0DC14f3cA09De21026C72c469De3e37AE08a | [URL](https://rinkeby.etherscan.io/address/0x968a0DC14f3cA09De21026C72c469De3e37AE08a) |
 | TutellusClientsVault | 0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23 | [URL](https://rinkeby.etherscan.ioaddress/0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23) |
 | TutellusRewardsVault | 0xA9cc2c221FbbC545328b05E5f6CA1102e00329EB | [URL](https://rinkeby.etherscan.io/address/0xA9cc2c221FbbC545328b05E5f6CA1102e00329EB) |
 | TutellusLaunchpadRewards | 0xF28B74F9F04a06590adb5eC626ea469B6A1EF8B8 | [URL](https://rinkeby.etherscan.io/address/0xF28B74F9F04a06590adb5eC626ea469B6A1EF8B8) |
