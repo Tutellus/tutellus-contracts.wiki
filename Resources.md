@@ -34,12 +34,13 @@
 | WETH | 0xc778417E063141139Fce010982780140Aa0cD5Ab | [URL](https://polygonscan.com/address/0xc778417E063141139Fce010982780140Aa0cD5Ab) |
 | UniswapFactory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://rinkeby.etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
 | UniswapRouter | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://rinkeby.etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
-| TutellusLaunchpadStaking (Nakamotos) | 0x6b8138dfdFCE435E34b6b9f55452F2922D28c8e2 | [URL](https://rinkeby.etherscan.io/address/0x6b8138dfdFCE435E34b6b9f55452F2922D28c8e2) |
-| TutellusLaunchpadFarming (Nakamotos) | 0x4f18c304BE8B7e54E8fD8CC50496e6Ab83CaE8b2 | [URL](https://rinkeby.etherscan.io/address/0x4f18c304BE8B7e54E8fD8CC50496e6Ab83CaE8b2) |
-| TutellusLaunchpadStaking (Vuterins) | 0x1035aB4428E6c0648b47164Ea62E7d611424a2FC | [URL](https://rinkeby.etherscan.io/address/0x1035aB4428E6c0648b47164Ea62E7d611424a2FC) |
-| TutellusLaunchpadFarming (Vuterins) | 0xC21d9143EbD1577588B9801c46bb9AB4A49E8c40 | [URL](https://rinkeby.etherscan.io/address/0xC21d9143EbD1577588B9801c46bb9AB4A49E8c40) |
-| TutellusLaunchpadStaking (Altcoiners) | 0x1ABdc06e0f7D93bc65e611B6B341dca351009124 | [URL](https://rinkeby.etherscan.io/address/0x1ABdc06e0f7D93bc65e611B6B341dca351009124) |
-| TutellusLaunchpadFarming (Altcoiners) | 0xC4dDe8B93Aa70744Ef01D00f279217F6EaD2DA19 | [URL](https://rinkeby.etherscan.io/address/0xC4dDe8B93Aa70744Ef01D00f279217F6EaD2DA19) |
+| TutellusFactionManager | 0xE65D1fC537a241Cc4BB453DA64E1A69FEa4996d9 | [URL](https://rinkeby.etherscan.io/address/0xE65D1fC537a241Cc4BB453DA64E1A69FEa4996d9) |
+| TutellusLaunchpadStaking (Nakamotos) | 0x92358d4eaEe6A0ED50d65a95F837a1049e3B3E43 | [URL](https://rinkeby.etherscan.io/address/0x92358d4eaEe6A0ED50d65a95F837a1049e3B3E43) |
+| TutellusLaunchpadFarming (Nakamotos) | 0xD62a2e79D2AFc1E4F9EE6121b2F347D2DfD101b3 | [URL](https://rinkeby.etherscan.io/address/0xD62a2e79D2AFc1E4F9EE6121b2F347D2DfD101b3) |
+| TutellusLaunchpadStaking (Vuterins) | 0xd3a7042D682767134e7c0254ba083d7E48bE24B9 | [URL](https://rinkeby.etherscan.io/address/0xd3a7042D682767134e7c0254ba083d7E48bE24B9) |
+| TutellusLaunchpadFarming (Vuterins) | 0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF | [URL](https://rinkeby.etherscan.io/address/0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF) |
+| TutellusLaunchpadStaking (Altcoiners) | 0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23 | [URL](https://rinkeby.etherscan.io/address/0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23) |
+| TutellusLaunchpadFarming (Altcoiners) | 0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221 | [URL](https://rinkeby.etherscan.io/address/0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221) |
 
 
 # RPCs
