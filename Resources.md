@@ -50,9 +50,7 @@
 
 ## Mainnet
 
-* https://rpc-mainnet.maticvigil.com
+* https://polygon-rpc.com/
 * (Alchemy) https://polygon-mainnet.g.alchemy.com/v2/ + API_KEY
 
 ## Testnet
-
-* https://rpc-mumbai.maticvigil.com
