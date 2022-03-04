@@ -43,6 +43,7 @@
 | TutellusLaunchpadStaking (Altcoiners) | 0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23 | [URL](https://rinkeby.etherscan.io/address/0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23) |
 | TutellusLaunchpadFarming (Altcoiners) | 0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221 | [URL](https://rinkeby.etherscan.io/address/0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221) |
 | TutellusIDOFactory | 0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d | [URL](https://rinkeby.etherscan.io/address/0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d) |
+| TutellusRewardsVaultV2 (Launchpad) | 0x77d94462BEBe632355C25E30DEb27DfD748901EF | [URL](https://rinkeby.etherscan.io/address/0x77d94462BEBe632355C25E30DEb27DfD748901EF) |
 
 
 # RPCs
