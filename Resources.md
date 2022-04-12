@@ -54,3 +54,16 @@
 * (Alchemy) https://polygon-mainnet.g.alchemy.com/v2/ + API_KEY
 
 ## Testnet
+
+
+# Error codes
+
+| Code | Description |
+| --- | --- |
+| 001 | Description |
+
+# Identifiers
+
+| ID | Reference |
+| --- | --- |
+| NAKAMOTOS_FACTION | Nakamotos Faction ID |
