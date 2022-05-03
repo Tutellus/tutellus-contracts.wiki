@@ -69,7 +69,13 @@
 ## Launchpad env (Rinkeby)
 | User | Mnemonic 
 | --- | --- |
-| sokar | `broom text recall ahead cover sniff wolf provide expire wire hover keep` |
+| sokardys | `broom text recall ahead cover sniff wolf provide expire wire hover keep` |
+| mcaballero | `express eyebrow type fluid light that phone choose search solve lazy fringe` |
+| victormerino | `vehicle entry throw calm pistol menu acquire tray car reform hamster process` |
+| krayko | `shell people change apology speak poverty moment first recycle board excuse abstract` |
+| dani | `input fire discover wild desk wrestle repair sand same begin actress truly` |
+| jordi | `arrive alarm reopen fancy large hedgehog wine ceiling sail want buzz outside` |
+| gperezalba | `already wide brown churn dentist accuse spice bean wild bar scrap iron` |
 
 
 # RPCs
