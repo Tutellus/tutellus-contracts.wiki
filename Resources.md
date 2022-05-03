@@ -64,6 +64,14 @@
 
 # Identifiers
 
-| ID | Reference |
-| --- | --- |
-| NAKAMOTOS_FACTION | Nakamotos Faction ID |
+# Identifiers
+
+| Reference | ID | Hash |
+| --- | --- | --- |
+| Nakamotos Faction | NAKAMOTOS_FACTION | 0xe33b57b9ff16e65a8c081e942bac1ac7295aed81796ec2c3e9aabc459783f2ae |
+| Launchpad Rewards Vault | LAUNCHPAD_REWARDS | 0x6526a0e46be91dff49dc4c3540d744a21ec5e97570796ddfada2c26163a1b65d |
+
+| Pauser role | PAUSER_ROLE | 0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a |
+| Proxy upgrader role | UPGRADER_ROLE | 0x189ab7a9244df0848122154315af71fe140f3db0fe014031783b0946b8c9d2e3 |
+| Default admin role | DEFAULT_ADMIN_ROLE | 0x0000000000000000000000000000000000000000000000000000000000000000 |
+
