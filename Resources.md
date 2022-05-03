@@ -66,7 +66,7 @@
 | TutellusIDOFactory | 0x7252dF39a3d9b60aB67D2c25041F88e8ce5795E8 | [URL](https://rinkeby.etherscan.io/address/0x7252dF39a3d9b60aB67D2c25041F88e8ce5795E8) |
 | TutellusRewardsVaultV2 (Launchpad) | 0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0 | [URL](https://rinkeby.etherscan.io/address/0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0) |
 
-## Launchpad env (Rinkeby)
+## Launchpad env wallets (Rinkeby)
 | User | Mnemonic 
 | --- | --- |
 | sokardys | `broom text recall ahead cover sniff wolf provide expire wire hover keep` |
