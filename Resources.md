@@ -42,41 +42,8 @@
 | TutellusLaunchpadFarming (Vuterins) | 0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF | [URL](https://rinkeby.etherscan.io/address/0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF) |
 | TutellusLaunchpadStaking (Altcoiners) | 0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23 | [URL](https://rinkeby.etherscan.io/address/0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23) |
 | TutellusLaunchpadFarming (Altcoiners) | 0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221 | [URL](https://rinkeby.etherscan.io/address/0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221) |
-| TutellusIDOFactory | 0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d | [URL](https://rinkeby.etherscan.io/address/0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d) |
+| TutellusIDOFactory | 0xCE59d1b88af4B55E9370FD03d3cd0459E7a1Ec2D | [URL](https://rinkeby.etherscan.io/address/0xCE59d1b88af4B55E9370FD03d3cd0459E7a1Ec2D) |
 | TutellusRewardsVaultV2 (Launchpad) | 0x68180441ad7457121739727Debb5e839c47B1589 | [URL](https://rinkeby.etherscan.io/address/0x68180441ad7457121739727Debb5e839c47B1589) |
-
-## Launchpad env (Rinkeby)
-| Contract | Address | Blockexplorer
-| --- | --- | --- |
-| TutellusManager | 0x745140eaD6c19A7e30eA47aF3b58C5Cb5Caa1a07 | [URL](https://rinkeby.etherscan.io/address/0x745140eaD6c19A7e30eA47aF3b58C5Cb5Caa1a07) |
-| TutellusERC20 | 0x940c10fdaf743ACA964ac0678aB3E78E485Cf39E | [URL](https://rinkeby.etherscan.io/address/0x940c10fdaf743ACA964ac0678aB3E78E485Cf39E) |
-| TutellusEnergy | 0x388F6778660D07578B426607DF6937baEBf9405B | [URL](https://rinkeby.etherscan.io/address/0x388F6778660D07578B426607DF6937baEBf9405B) |
-| Tutellus721 | 0x956A0BdCe0f560a4FB22385c409fB8947C838317 | [URL](https://rinkeby.etherscan.io/address/0x956A0BdCe0f560a4FB22385c409fB8947C838317) |
-| TutellusLaunchpadRewards | 0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0 | [URL](https://rinkeby.etherscan.io/address/0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0) |
-| LPToken | 0x3A9BF2D9e879d1a97d19C130bC82a612fF9D1827 | [URL](https://rinkeby.etherscan.io/address/0x3A9BF2D9e879d1a97d19C130bC82a612fF9D1827) |
-| TutellusFactionManager | 0xd1d90edc0D239b9C295593536F7a33c49cD1e41A | [URL](https://rinkeby.etherscan.io/address/0xd1d90edc0D239b9C295593536F7a33c49cD1e41A) |
-| TutellusLaunchpadStaking (Nakamotos) | 0xDFc88B67127868e0FA908Abf9046D11c4b279F10 | [URL](https://rinkeby.etherscan.io/address/0xDFc88B67127868e0FA908Abf9046D11c4b279F10) |
-| TutellusLaunchpadFarming (Nakamotos) | 0xa6D8fc7e5a7A4AFfAcc3beE6C2E9e95855E31f62 | [URL](https://rinkeby.etherscan.io/address/0xa6D8fc7e5a7A4AFfAcc3beE6C2E9e95855E31f62) |
-| TutellusLaunchpadStaking (Vuterins) | 0x42B2bb08F5aF3f19ec78FCB771ebCDD08210bf01 | [URL](https://rinkeby.etherscan.io/address/0x42B2bb08F5aF3f19ec78FCB771ebCDD08210bf01) |
-| TutellusLaunchpadFarming (Vuterins) | 0x2DD8e5898B8A2aBe0188abb7114E4756D0958c7b | [URL](https://rinkeby.etherscan.io/address/0x2DD8e5898B8A2aBe0188abb7114E4756D0958c7b) |
-| TutellusLaunchpadStaking (Altcoiners) | 0x2a0Ef6bc48c77D145A244D89f3e2047095A2c518 | [URL](https://rinkeby.etherscan.io/address/0x2a0Ef6bc48c77D145A244D89f3e2047095A2c518) |
-| TutellusLaunchpadFarming (Altcoiners) | 0xe260BB994E33CB35EaAcf80432Efeb66aEA6e3a5 | [URL](https://rinkeby.etherscan.io/address/0xe260BB994E33CB35EaAcf80432Efeb66aEA6e3a5) |
-| IDO (closed) | 0x5431b9516bC59810132932Da4f3790e9541Ef132 | [URL](https://rinkeby.etherscan.io/address/0x5431b9516bC59810132932Da4f3790e9541Ef132) |
-| IDO (open) | 0x8E72eC729eF6Bb20F7762D9E7192b9AA566d93b0 | [URL](https://rinkeby.etherscan.io/address/0x8E72eC729eF6Bb20F7762D9E7192b9AA566d93b0) |
-| TutellusIDOFactory | 0x7252dF39a3d9b60aB67D2c25041F88e8ce5795E8 | [URL](https://rinkeby.etherscan.io/address/0x7252dF39a3d9b60aB67D2c25041F88e8ce5795E8) |
-| TutellusRewardsVaultV2 (Launchpad) | 0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0 | [URL](https://rinkeby.etherscan.io/address/0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0) |
-
-## Launchpad env wallets (Rinkeby)
-| User | Mnemonic 
-| --- | --- |
-| sokardys | `broom text recall ahead cover sniff wolf provide expire wire hover keep` |
-| mcaballero | `express eyebrow type fluid light that phone choose search solve lazy fringe` |
-| victormerino | `vehicle entry throw calm pistol menu acquire tray car reform hamster process` |
-| krayko | `shell people change apology speak poverty moment first recycle board excuse abstract` |
-| dani | `input fire discover wild desk wrestle repair sand same begin actress truly` |
-| jordi | `arrive alarm reopen fancy large hedgehog wine ceiling sail want buzz outside` |
-| gperezalba | `already wide brown churn dentist accuse spice bean wild bar scrap iron` |
-
 
 # RPCs
 
