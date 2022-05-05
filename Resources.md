@@ -45,7 +45,7 @@
 | TutellusIDOFactory | 0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d | [URL](https://rinkeby.etherscan.io/address/0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d) |
 | IDO (Address) | 0xF9a99808bf609bF9527d4D1d1969Cf2Ed4a41e32 | [URL](https://rinkeby.etherscan.io/address/0xF9a99808bf609bF9527d4D1d1969Cf2Ed4a41e32) |
 | IDO (ABI) | 0xE20E57EEA8fFcbB8C6018097BF59d18E153C912e | [URL](https://rinkeby.etherscan.io/address/0xE20E57EEA8fFcbB8C6018097BF59d18E153C912e) |
-| TutellusRewardsVaultV2 (Launchpad) | 0x68180441ad7457121739727Debb5e839c47B1589 | [URL](https://rinkeby.etherscan.io/address/0x68180441ad7457121739727Debb5e839c47B1589) |
+| TutellusRewardsVaultV2 (Launchpad) | 0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0 | [URL](https://rinkeby.etherscan.io/address/0x560b4Fc9666BFF8D8C8C8cf653F11f5D20D8aAb0) |
 
 # RPCs
 
