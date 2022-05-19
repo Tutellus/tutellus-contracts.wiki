@@ -23,8 +23,8 @@
 ## Testnet (Rinkeby)
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
-| TutellusManager | 0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45 | [URL](https://rinkeby.etherscan.io/address/0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45) |
 | (TUT) TutellusERC20 | 0x0E06483c44364596e3112390b1105Bb248bc5BCD | [URL](https://rinkeby.etherscan.io/address/0x0E06483c44364596e3112390b1105Bb248bc5BCD) |
+| TutellusManager | 0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45 | [URL](https://rinkeby.etherscan.io/address/0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45) |
 | TutellusEnergy | 0x582C10dAa0ccdF4D536ca39074Cc62E736441AF8 | [URL](https://rinkeby.etherscan.io/address/0x582C10dAa0ccdF4D536ca39074Cc62E736441AF8) |
 | Tutellus721 | 0x452d728BA5A58D0aa8E0e6846d34E46faDb7D1aC | [URL](https://rinkeby.etherscan.io/address/0x452d728BA5A58D0aa8E0e6846d34E46faDb7D1aC) |
 | TutellusClientsVault | 0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23 | [URL](https://rinkeby.etherscan.ioaddress/0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23) |
