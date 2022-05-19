@@ -4,7 +4,9 @@
 ## Mainnet
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
-| TutellusERC20 | 0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d | [URL](https://polygonscan.com/address/0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d) |
+| (TUT) TutellusERC20 | 0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d | [URL](https://polygonscan.com/address/0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d) |
+| WMATIC | 0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270 | [URL](https://polygonscan.com/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
+| WBTC | 0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6 | [URL](https://polygonscan.com/address/0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6) |
 | TutellusRoleManager | 0x6c96591ead6daef54319310b90873b6e898936cd| [URL](https://polygonscan.com/address/0x6c96591ead6daef54319310b90873b6e898936cd) |
 | TutellusDeployer | 0xF33dCE7f829157500a5351475384D54E45C7AFF6  | [URL](https://polygonscan.com/address/0xF33dCE7f829157500a5351475384D54E45C7AFF62) |
 | TutellusClientsVault | 0xe5248f3d79626b934a5524e0a18fdf7a0d52cef2 | [URL](https://polygonscan.com/address/0xe5248f3d79626b934a5524e0a18fdf7a0d52cef2) |
@@ -17,13 +19,12 @@
 | Sushi Pool WBTC - TUT | 0x5d9ac8993b714df01d079d1b5b0b592e579ca099 | [URL](https://polygonscan.com/address/0x5d9ac8993b714df01d079d1b5b0b592e579ca099) |
 | Sushi Router | 0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506 | [URL](https://polygonscan.com/address/0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506) |
 | Sushi Factory | 0xc35DADB65012eC5796536bD9864eD8773aBc74C4 | [URL](https://polygonscan.com/address/0xc35DADB65012eC5796536bD9864eD8773aBc74C4) |
-| WMATIC | 0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270 | [URL](https://polygonscan.com/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
 
 ## Testnet (Rinkeby)
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
 | TutellusManager | 0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45 | [URL](https://rinkeby.etherscan.io/address/0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45) |
-| TutellusERC20 | 0x0E06483c44364596e3112390b1105Bb248bc5BCD | [URL](https://rinkeby.etherscan.io/address/0x0E06483c44364596e3112390b1105Bb248bc5BCD) |
+| (TUT) TutellusERC20 | 0x0E06483c44364596e3112390b1105Bb248bc5BCD | [URL](https://rinkeby.etherscan.io/address/0x0E06483c44364596e3112390b1105Bb248bc5BCD) |
 | TutellusEnergy | 0x582C10dAa0ccdF4D536ca39074Cc62E736441AF8 | [URL](https://rinkeby.etherscan.io/address/0x582C10dAa0ccdF4D536ca39074Cc62E736441AF8) |
 | Tutellus721 | 0x452d728BA5A58D0aa8E0e6846d34E46faDb7D1aC | [URL](https://rinkeby.etherscan.io/address/0x452d728BA5A58D0aa8E0e6846d34E46faDb7D1aC) |
 | TutellusClientsVault | 0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23 | [URL](https://rinkeby.etherscan.ioaddress/0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23) |
@@ -34,10 +35,10 @@
 | TutellusTeamVault | 0xEfAe204c41775384c9D59617312A616Eca24d40f | [URL](https://rinkeby.etherscan.io/address/0xEfAe204c41775384c9D59617312A616Eca24d40f) |
 | TutellusStaking | 0x86950F8b1990bE2bb1e7af1d027EFe1af20efCaE | [URL](https://rinkeby.etherscan.io/address/0x86950F8b1990bE2bb1e7af1d027EFe1af20efCaE) |
 | TutellusFarming | 0xD3762d05890D56c8F67242F053a20E7c823e5bfd | [URL](https://rinkeby.etherscan.io/address/0xD3762d05890D56c8F67242F053a20E7c823e5bfd) |
-| UniswapPool | 0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4 | [URL](https://rinkeby.etherscan.io/address/0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4) |
-| WETH | 0xc778417E063141139Fce010982780140Aa0cD5Ab | [URL](https://polygonscan.com/address/0xc778417E063141139Fce010982780140Aa0cD5Ab) |
-| UniswapFactory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://rinkeby.etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
-| UniswapRouter | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://rinkeby.etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
+| Uniswap Pool WETH - TUT | 0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4 | [URL](https://rinkeby.etherscan.io/address/0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4) |
+| WETH | 0xc778417E063141139Fce010982780140Aa0cD5Ab | [URL](https://rinkeby.etherscan.io/address/0xc778417E063141139Fce010982780140Aa0cD5Ab) |
+| Uniswap Router | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://rinkeby.etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
+| Uniswap Factory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://rinkeby.etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
 | TutellusFactionManager | 0xE65D1fC537a241Cc4BB453DA64E1A69FEa4996d9 | [URL](https://rinkeby.etherscan.io/address/0xE65D1fC537a241Cc4BB453DA64E1A69FEa4996d9) |
 | TutellusLaunchpadStaking (Nakamotos) | 0x92358d4eaEe6A0ED50d65a95F837a1049e3B3E43 | [URL](https://rinkeby.etherscan.io/address/0x92358d4eaEe6A0ED50d65a95F837a1049e3B3E43) |
 | TutellusLaunchpadFarming (Nakamotos) | 0xD62a2e79D2AFc1E4F9EE6121b2F347D2DfD101b3 | [URL](https://rinkeby.etherscan.io/address/0xD62a2e79D2AFc1E4F9EE6121b2F347D2DfD101b3) |
