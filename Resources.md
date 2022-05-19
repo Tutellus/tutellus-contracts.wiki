@@ -14,7 +14,10 @@
 | TutellusTeamVault | 0x79a3DBFE4592592473621f2EA88c23a30d87e0E7| [URL](https://polygonscan.com/address/0x79a3DBFE4592592473621f2EA88c23a30d87e0E7) |
 | TutellusStaking | 0x28caa843cb577d892a8b6ec3f24aa682ed22be68 | [URL](https://polygonscan.com/address/0x28caa843cb577d892a8b6ec3f24aa682ed22be68) |
 | TutellusFarming | 0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b | [URL](https://polygonscan.com/address/0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b) |
-| SushiPool | 0x5d9ac8993b714df01d079d1b5b0b592e579ca099| [URL](https://polygonscan.com/address/0x5d9ac8993b714df01d079d1b5b0b592e579ca099) |
+| Sushi Pool WBTC - TUT | 0x5d9ac8993b714df01d079d1b5b0b592e579ca099 | [URL](https://polygonscan.com/address/0x5d9ac8993b714df01d079d1b5b0b592e579ca099) |
+| Sushi Router | 0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506 | [URL](https://polygonscan.com/address/0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506) |
+| Sushi Factory | 0xc35DADB65012eC5796536bD9864eD8773aBc74C4 | [URL](https://polygonscan.com/address/0xc35DADB65012eC5796536bD9864eD8773aBc74C4) |
+| WMATIC | 0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270 | [URL](https://polygonscan.com/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
 
 ## Testnet (Rinkeby)
 | Contract | Address | Blockexplorer
