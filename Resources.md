@@ -70,8 +70,6 @@
 
 # Identifiers
 
-# Identifiers
-
 | Reference | ID | Hash |
 | --- | --- | --- |
 | Nakamotos Faction | NAKAMOTOS_FACTION | 0xe33b57b9ff16e65a8c081e942bac1ac7295aed81796ec2c3e9aabc459783f2ae |
