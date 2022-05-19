@@ -5,8 +5,6 @@
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
 | (TUT) TutellusERC20 | 0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d | [URL](https://polygonscan.com/address/0x12a34a6759c871c4c1e8a0a42cfc97e4d7aaf68d) |
-| WMATIC | 0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270 | [URL](https://polygonscan.com/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
-| WBTC | 0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6 | [URL](https://polygonscan.com/address/0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6) |
 | TutellusRoleManager | 0x6c96591ead6daef54319310b90873b6e898936cd| [URL](https://polygonscan.com/address/0x6c96591ead6daef54319310b90873b6e898936cd) |
 | TutellusDeployer | 0xF33dCE7f829157500a5351475384D54E45C7AFF6  | [URL](https://polygonscan.com/address/0xF33dCE7f829157500a5351475384D54E45C7AFF62) |
 | TutellusClientsVault | 0xe5248f3d79626b934a5524e0a18fdf7a0d52cef2 | [URL](https://polygonscan.com/address/0xe5248f3d79626b934a5524e0a18fdf7a0d52cef2) |
@@ -16,9 +14,11 @@
 | TutellusTeamVault | 0x79a3DBFE4592592473621f2EA88c23a30d87e0E7| [URL](https://polygonscan.com/address/0x79a3DBFE4592592473621f2EA88c23a30d87e0E7) |
 | TutellusStaking | 0x28caa843cb577d892a8b6ec3f24aa682ed22be68 | [URL](https://polygonscan.com/address/0x28caa843cb577d892a8b6ec3f24aa682ed22be68) |
 | TutellusFarming | 0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b | [URL](https://polygonscan.com/address/0x57eb1b68f2ae0f77bf54f5ee6133be80d6381d1b) |
+| WBTC | 0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6 | [URL](https://polygonscan.com/address/0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6) |
 | Sushi Pool WBTC - TUT | 0x5d9ac8993b714df01d079d1b5b0b592e579ca099 | [URL](https://polygonscan.com/address/0x5d9ac8993b714df01d079d1b5b0b592e579ca099) |
 | Sushi Router | 0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506 | [URL](https://polygonscan.com/address/0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506) |
 | Sushi Factory | 0xc35DADB65012eC5796536bD9864eD8773aBc74C4 | [URL](https://polygonscan.com/address/0xc35DADB65012eC5796536bD9864eD8773aBc74C4) |
+| WMATIC | 0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270 | [URL](https://polygonscan.com/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
 
 ## Testnet (Rinkeby)
 | Contract | Address | Blockexplorer
