@@ -73,6 +73,7 @@
 
 | Reference | ID | Hash |
 | --- | --- | --- |
+| Clients Vault | CLIENTS_VAULT | 0x96b0ffd9e4ed14e35ae0ce8c1ade7b592348d20a1c5da454e666d28e4006dddf |
 | Nakamotos Faction | NAKAMOTOS_FACTION | 0xe33b57b9ff16e65a8c081e942bac1ac7295aed81796ec2c3e9aabc459783f2ae |
 | Launchpad Rewards Vault | LAUNCHPAD_REWARDS | 0x6526a0e46be91dff49dc4c3540d744a21ec5e97570796ddfada2c26163a1b65d |
 | Pauser role | PAUSER_ROLE | 0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a |
