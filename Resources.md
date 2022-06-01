@@ -8,7 +8,7 @@
 | TutellusManager | 0x73205567d90A45533879eF39a29920056225eFB2 | [URL](https://polygonscan.com/address/0x73205567d90A45533879eF39a29920056225eFB2) |
 | TutellusRoleManager | 0x6c96591ead6daef54319310b90873b6e898936cd| [URL](https://polygonscan.com/address/0x6c96591ead6daef54319310b90873b6e898936cd) |
 | TutellusDeployer | 0xF33dCE7f829157500a5351475384D54E45C7AFF6  | [URL](https://polygonscan.com/address/0xF33dCE7f829157500a5351475384D54E45C7AFF62) |
-| TutellusClientsVault | 0xe5248f3d79626b934a5524e0a18fdf7a0d52cef2 | [URL](https://polygonscan.com/address/0xe5248f3d79626b934a5524e0a18fdf7a0d52cef2) |
+| TutellusClientsVaultV2 | 0x9E7b780Ebc944260081A443d5703D86DcAef002c | [URL](https://polygonscan.com/address/0x9E7b780Ebc944260081A443d5703D86DcAef002c) |
 | TutellusRewardsVault | 0xc7963fb87c365f67247f97d329d50b9ec5a374b8 | [URL](https://polygonscan.com/address/0xc7963fb87c365f67247f97d329d50b9ec5a374b8) |
 | TutellusHoldersVault | 0xe0ff071e9c2f7ca021dbc7e4630a8e92a90c9242 | [URL](https://polygonscan.com/address/0xe0ff071e9c2f7ca021dbc7e4630a8e92a90c9242) |
 | TutellusTreasuryVault | 0x2851e29189b115aabab7678b34f13124ec242da8| [URL](https://polygonscan.com/address/0x2851e29189b115aabab7678b34f13124ec242da8) |
