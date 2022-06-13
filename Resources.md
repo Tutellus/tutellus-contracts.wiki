@@ -47,7 +47,7 @@
 | TutellusLaunchpadFarming (Vuterins) | 0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF | [URL](https://rinkeby.etherscan.io/address/0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF) |
 | TutellusLaunchpadStaking (Altcoiners) | 0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23 | [URL](https://rinkeby.etherscan.io/address/0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23) |
 | TutellusLaunchpadFarming (Altcoiners) | 0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221 | [URL](https://rinkeby.etherscan.io/address/0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221) |
-| TutellusIDOFactory | 0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d | [URL](https://rinkeby.etherscan.io/address/0x87a2FBFC4d44Eeb4b0e7Ed31011D89a08706014d) |
+| TutellusIDOFactory | 0xdf529A0A84Af0889D5afcc8eb7B9C864F4c4A2B8 | [URL](https://rinkeby.etherscan.io/address/0xdf529A0A84Af0889D5afcc8eb7B9C864F4c4A2B8) |
 | IDO (Address) | 0x6047a1Be6cE973449516B708B2897D2E9D15C422 | [URL](https://rinkeby.etherscan.io/address/0x6047a1Be6cE973449516B708B2897D2E9D15C422) |
 | IDO (ABI) | 0xE20E57EEA8fFcbB8C6018097BF59d18E153C912e | [URL](https://rinkeby.etherscan.io/address/0xE20E57EEA8fFcbB8C6018097BF59d18E153C912e) |
 | TutellusRewardsVaultV2 (Launchpad) | 0xC6a1d70f9C3e3666C0F0373ee3B5D8D34949d6C5 | [URL](https://rinkeby.etherscan.io/address/0xC6a1d70f9C3e3666C0F0373ee3B5D8D34949d6C5) |
