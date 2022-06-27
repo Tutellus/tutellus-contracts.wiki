@@ -69,8 +69,8 @@
 | TutellusTreasuryVault | 0xD4D43E20a2A9C87e7B5C99943153FeCbCBe51661 | [URL](https://goerli.etherscan.io/address/0xD4D43E20a2A9C87e7B5C99943153FeCbCBe51661) |
 | TutellusTeamVault | 0x266734d64Db422076c34101181d2Ab4352D0B152 | [URL](https://goerli.etherscan.io/address/0x266734d64Db422076c34101181d2Ab4352D0B152) |
 | TutellusStaking | 0xfa3fCc25b33bB2860025F0f2C93846d861188E04 | [URL](https://goerli.etherscan.io/address/0xfa3fCc25b33bB2860025F0f2C93846d861188E04) |
-| TutellusFarming | 0x6eA39dB926fCaad0aB036b32B51a1f45b126E44C | [URL](https://goerli.etherscan.io/address/0x6eA39dB926fCaad0aB036b32B51a1f45b126E44C) |
-| Uniswap Pool WBTC - TUT | 0xAB134443Ebf6ab886D0a0278A486669b81515679 | [URL](https://goerli.etherscan.io/address/0xAB134443Ebf6ab886D0a0278A486669b81515679) |
+| TutellusFarming | 0x92720B0Cc701061F8B9829b4e358d31e0FD99119 | [URL](https://goerli.etherscan.io/address/0x92720B0Cc701061F8B9829b4e358d31e0FD99119) |
+| Uniswap Pool WBTC - TUT | 0xA8a6972b6B5399A679d0b60F916F74c07B0D5128 | [URL](https://goerli.etherscan.io/address/0xA8a6972b6B5399A679d0b60F916F74c07B0D5128) |
 | Uniswap Router | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://goerli.etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
 | Uniswap Factory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://goerli.etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
 | TutellusFactionManager | 0x0A107307A227e229143fC4ABfDeed5871A8208E6 | [URL](https://goerli.etherscan.io/address/0x0A107307A227e229143fC4ABfDeed5871A8208E6) |
