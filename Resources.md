@@ -80,6 +80,7 @@
 | TutellusLaunchpadFarming (Vuterins) | 0xa1D4ABF798b5EcE502D974CA295Fb71641651c83 | [URL](https://goerli.etherscan.io/address/0xa1D4ABF798b5EcE502D974CA295Fb71641651c83) |
 | TutellusLaunchpadStaking (Altcoiners) | 0xE38E857afc280E234cbb6a6E1Ea821d1c6c6e932 | [URL](https://goerli.etherscan.io/address/0xE38E857afc280E234cbb6a6E1Ea821d1c6c6e932) |
 | TutellusLaunchpadFarming (Altcoiners) | 0x443Ba76642C406fE1f9a2e44F27bb24d56Cac581 | [URL](https://goerli.etherscan.io/address/0x443Ba76642C406fE1f9a2e44F27bb24d56Cac581) |
+| TutellusEnergyMultiplierManager | 0xE071A68eb7AD647D61c9F37de7011aC46351DB25 | [URL](https://goerli.etherscan.io/address/0xE071A68eb7AD647D61c9F37de7011aC46351DB25) |
 | TutellusIDOFactory | 0x060123A1B5839C952C25C7BD9C2BAFB188519eAB | [URL](https://goerli.etherscan.io/address/0x060123A1B5839C952C25C7BD9C2BAFB188519eAB) |
 | IDO1 | 0x0Ed164F13F67468f0CCAa4ce46D73ebad0E4F785 | [URL](https://goerli.etherscan.io/address/0x0Ed164F13F67468f0CCAa4ce46D73ebad0E4F785) |
 | IDO2 | 0x967951488b166Ea6d8155581705e6eB367E70986 | [URL](https://goerli.etherscan.io/address/0x967951488b166Ea6d8155581705e6eB367E70986) |
