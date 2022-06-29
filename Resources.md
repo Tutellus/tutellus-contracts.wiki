@@ -59,34 +59,34 @@
 ## Testnet (Goerli)
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
-| (TUT) TutellusERC20 | 0x0975234abB45394582299bB3a8fC50F1903C1ac2 | [URL](https://goerli.etherscan.io/address/0x0975234abB45394582299bB3a8fC50F1903C1ac2) |
-| TutellusManager | 0xF182F7576867D6516C280aacbE99c8230250C153 | [URL](https://goerli.etherscan.io/address/0xF182F7576867D6516C280aacbE99c8230250C153) |
-| TutellusEnergy | 0xd99632E05EBcfB8216a12DFFE75fF4f1587B8873 | [URL](https://goerli.etherscan.io/address/0xd99632E05EBcfB8216a12DFFE75fF4f1587B8873) |
+| (TUT) TutellusERC20 | 0x930f169A87545a8c6a3e7934d42d1582c03e1b35 | [URL](https://goerli.etherscan.io/address/0x930f169A87545a8c6a3e7934d42d1582c03e1b35) |
+| TutellusManager | 0x0e75e4D2041287813a693971634400EAe765910C | [URL](https://goerli.etherscan.io/address/0x0e75e4D2041287813a693971634400EAe765910C) |
+| TutellusEnergy | 0xd0977Cce3094772297ACB21c41cd44752D7768Ed | [URL](https://goerli.etherscan.io/address/0xd0977Cce3094772297ACB21c41cd44752D7768Ed) |
 | Tutellus721 | | [URL](https://goerli.etherscan.io/address/) |
-| TutellusClientsVault | 0xe9e298924bEAC526b39906C159d922A8bA1F1E7d | [URL](https://goerli.etherscan.ioaddress/0xe9e298924bEAC526b39906C159d922A8bA1F1E7d) |
-| TutellusRewardsVault | 0xC44d907d61fB0363Cd96D628Cad6c9748976F717 | [URL](https://goerli.etherscan.io/address/0xC44d907d61fB0363Cd96D628Cad6c9748976F717) |
-| TutellusHoldersVault | 0x03cee792294242b988A00EFa018868B85CA2058D | [URL](https://goerli.etherscan.io/address/0x03cee792294242b988A00EFa018868B85CA2058D) |
-| TutellusTreasuryVault | 0xD4D43E20a2A9C87e7B5C99943153FeCbCBe51661 | [URL](https://goerli.etherscan.io/address/0xD4D43E20a2A9C87e7B5C99943153FeCbCBe51661) |
-| TutellusTeamVault | 0x266734d64Db422076c34101181d2Ab4352D0B152 | [URL](https://goerli.etherscan.io/address/0x266734d64Db422076c34101181d2Ab4352D0B152) |
-| TutellusStaking | 0xfa3fCc25b33bB2860025F0f2C93846d861188E04 | [URL](https://goerli.etherscan.io/address/0xfa3fCc25b33bB2860025F0f2C93846d861188E04) |
-| TutellusFarming | 0x92720B0Cc701061F8B9829b4e358d31e0FD99119 | [URL](https://goerli.etherscan.io/address/0x92720B0Cc701061F8B9829b4e358d31e0FD99119) |
-| Uniswap Pool WBTC - TUT | 0xA8a6972b6B5399A679d0b60F916F74c07B0D5128 | [URL](https://goerli.etherscan.io/address/0xA8a6972b6B5399A679d0b60F916F74c07B0D5128) |
+| TutellusClientsVault | 0x5c8E00e5dCe432B563A54A59DD52d84920bC6Ad7 | [URL](https://goerli.etherscan.ioaddress/0x5c8E00e5dCe432B563A54A59DD52d84920bC6Ad7) |
+| TutellusRewardsVault | 0x83DEaE10817b53dC340710461Ea5117DcDEc5ba5 | [URL](https://goerli.etherscan.io/address/0x83DEaE10817b53dC340710461Ea5117DcDEc5ba5) |
+| TutellusHoldersVault | 0x3238781721EFb96c5A96942Ab4d716Af3D7fd068 | [URL](https://goerli.etherscan.io/address/0x3238781721EFb96c5A96942Ab4d716Af3D7fd068) |
+| TutellusTreasuryVault | 0xd5dBA19b0f5e8a7508391996965650ec557Af5BF | [URL](https://goerli.etherscan.io/address/0xd5dBA19b0f5e8a7508391996965650ec557Af5BF) |
+| TutellusTeamVault | 0xA841484Ac95288C84E471F961fBB8803B758A3FA | [URL](https://goerli.etherscan.io/address/0xA841484Ac95288C84E471F961fBB8803B758A3FA) |
+| TutellusStaking | 0xfFe1f66624758BC1D64E60a27b8D34B6140B9220 | [URL](https://goerli.etherscan.io/address/0xfFe1f66624758BC1D64E60a27b8D34B6140B9220) |
+| TutellusFarming | 0x28Df74104739654f186253a9BCDA6a6D777fdc63 | [URL](https://goerli.etherscan.io/address/0x28Df74104739654f186253a9BCDA6a6D777fdc63) |
+| Uniswap Pool WBTC - TUT | 0xfd5447D667eB6960fA326cfa68b7936f52940cA7 | [URL](https://goerli.etherscan.io/address/0xfd5447D667eB6960fA326cfa68b7936f52940cA7) |
 | Uniswap Router | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://goerli.etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
 | Uniswap Factory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://goerli.etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
-| TutellusFactionManager | 0x0A107307A227e229143fC4ABfDeed5871A8208E6 | [URL](https://goerli.etherscan.io/address/0x0A107307A227e229143fC4ABfDeed5871A8208E6) |
-| TutellusLaunchpadStaking (Nakamotos) | 0x2fD714ff34FBbA98f996389ed4AcE185706fF236 | [URL](https://goerli.etherscan.io/address/0x2fD714ff34FBbA98f996389ed4AcE185706fF236) |
-| TutellusLaunchpadFarming (Nakamotos) | 0x62Be732B56A71d71bbCcaD84bdeFAC56E09617b1 | [URL](https://goerli.etherscan.io/address/0x62Be732B56A71d71bbCcaD84bdeFAC56E09617b1) |
-| TutellusLaunchpadStaking (Vuterins) | 0xc9Fd27f4848e881d068bCEcFb612b70BEEAC5e5c | [URL](https://goerli.etherscan.io/address/0xc9Fd27f4848e881d068bCEcFb612b70BEEAC5e5c) |
-| TutellusLaunchpadFarming (Vuterins) | 0xa1D4ABF798b5EcE502D974CA295Fb71641651c83 | [URL](https://goerli.etherscan.io/address/0xa1D4ABF798b5EcE502D974CA295Fb71641651c83) |
-| TutellusLaunchpadStaking (Altcoiners) | 0xE38E857afc280E234cbb6a6E1Ea821d1c6c6e932 | [URL](https://goerli.etherscan.io/address/0xE38E857afc280E234cbb6a6E1Ea821d1c6c6e932) |
-| TutellusLaunchpadFarming (Altcoiners) | 0x443Ba76642C406fE1f9a2e44F27bb24d56Cac581 | [URL](https://goerli.etherscan.io/address/0x443Ba76642C406fE1f9a2e44F27bb24d56Cac581) |
-| TutellusEnergyMultiplierManager | 0xE071A68eb7AD647D61c9F37de7011aC46351DB25 | [URL](https://goerli.etherscan.io/address/0xE071A68eb7AD647D61c9F37de7011aC46351DB25) |
-| TutellusIDOFactory | 0x060123A1B5839C952C25C7BD9C2BAFB188519eAB | [URL](https://goerli.etherscan.io/address/0x060123A1B5839C952C25C7BD9C2BAFB188519eAB) |
+| TutellusFactionManager | 0x661B5AacAA7E8044108515261C0aAB4f27a3BB4a | [URL](https://goerli.etherscan.io/address/0x661B5AacAA7E8044108515261C0aAB4f27a3BB4a) |
+| TutellusLaunchpadStaking (Nakamotos) | 0xEbF4FC554D41c2Aa252A71C50b30a5e6A949A4ca | [URL](https://goerli.etherscan.io/address/0xEbF4FC554D41c2Aa252A71C50b30a5e6A949A4ca) |
+| TutellusLaunchpadFarming (Nakamotos) | 0x8BFD5015A37A9cb3f49a2f43B42c82726805635b | [URL](https://goerli.etherscan.io/address/0x8BFD5015A37A9cb3f49a2f43B42c82726805635b) |
+| TutellusLaunchpadStaking (Vuterins) | 0x0De1E3e0E379AA71Bc510857AfC1608E289CbAa9 | [URL](https://goerli.etherscan.io/address/0x0De1E3e0E379AA71Bc510857AfC1608E289CbAa9) |
+| TutellusLaunchpadFarming (Vuterins) | 0x540970b68Cf7FFB93B479848542CC389381d2bc4 | [URL](https://goerli.etherscan.io/address/0x540970b68Cf7FFB93B479848542CC389381d2bc4) |
+| TutellusLaunchpadStaking (Altcoiners) | 0x1a3ca84f863B6C1F09C9dE0A54895A488a1494dd | [URL](https://goerli.etherscan.io/address/0x1a3ca84f863B6C1F09C9dE0A54895A488a1494dd) |
+| TutellusLaunchpadFarming (Altcoiners) | 0x2898592612873d0BdDE25577F90cDa0D35E3E11C | [URL](https://goerli.etherscan.io/address/0x2898592612873d0BdDE25577F90cDa0D35E3E11C) |
+| TutellusEnergyMultiplierManager | 0xb1D2ec1B546a8E71Bb198502c146D283dc16BE92 | [URL](https://goerli.etherscan.io/address/0xb1D2ec1B546a8E71Bb198502c146D283dc16BE92) |
+| TutellusIDOFactory | 0x23a6c2E4ac83179364d492Fc5bf5AE391a05B3Cf | [URL](https://goerli.etherscan.io/address/0x23a6c2E4ac83179364d492Fc5bf5AE391a05B3Cf) |
 | IDO1 | 0x0Ed164F13F67468f0CCAa4ce46D73ebad0E4F785 | [URL](https://goerli.etherscan.io/address/0x0Ed164F13F67468f0CCAa4ce46D73ebad0E4F785) |
 | IDO2 | 0x967951488b166Ea6d8155581705e6eB367E70986 | [URL](https://goerli.etherscan.io/address/0x967951488b166Ea6d8155581705e6eB367E70986) |
 | IDO3 | 0xAD757Fd72049064f301A2180f4Eb121Fb92c9891 | [URL](https://goerli.etherscan.io/address/0xAD757Fd72049064f301A2180f4Eb121Fb92c9891) |
-| TutellusRewardsVaultV2 (Launchpad) | 0x033C078dC466D6A03de95c660b940Ad4cbE39DC7 | [URL](https://goerli.etherscan.io/address/0x033C078dC466D6A03de95c660b940Ad4cbE39DC7) |
-| TutellusWhitelist | 0x5F1a679b87222122de92A68C3c7e5A4A92455Deb | [URL](https://goerli.etherscan.io/address/0x5F1a679b87222122de92A68C3c7e5A4A92455Deb) |
+| TutellusRewardsVaultV2 (Launchpad) | 0xD451458ca5A4081bdB0dfd96D0d99F974fFAc96E | [URL](https://goerli.etherscan.io/address/0xD451458ca5A4081bdB0dfd96D0d99F974fFAc96E) |
+| TutellusWhitelist | 0x7B6e624f144D6fA4792a6FCEc02F33E9E5e3BE27 | [URL](https://goerli.etherscan.io/address/0x7B6e624f144D6fA4792a6FCEc02F33E9E5e3BE27) |
 
 # RPCs
 
