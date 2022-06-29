@@ -51,6 +51,7 @@
 | IDO1 | 0xAB25CBdD7396Cf0d22Df9180fB83D98ebFDb4CaF | [URL](https://rinkeby.etherscan.io/address/0xAB25CBdD7396Cf0d22Df9180fB83D98ebFDb4CaF) |
 | IDO2 | 0xb2b792f357198d30FA3EA6be200343C4F537Df9d | [URL](https://rinkeby.etherscan.io/address/0xb2b792f357198d30FA3EA6be200343C4F537Df9d) |
 | IDO3 | 0xa761978064b037861DDe469D62B89EB33845f4F0 | [URL](https://rinkeby.etherscan.io/address/0xa761978064b037861DDe469D62B89EB33845f4F0) |
+| IDO4 | 0x5d67be8fE0581b997458A15662869f6d5F5ec34d | [URL](https://rinkeby.etherscan.io/address/0x5d67be8fE0581b997458A15662869f6d5F5ec34d) |
 | IDO (ABI) | 0x6486d7801a2f5dc0945cacfbe09b9b04b7e131ba | [URL](https://rinkeby.etherscan.io/address/0x6486d7801a2f5dc0945cacfbe09b9b04b7e131ba) |
 | TutellusRewardsVaultV2 (Launchpad) | 0xC6a1d70f9C3e3666C0F0373ee3B5D8D34949d6C5 | [URL](https://rinkeby.etherscan.io/address/0xC6a1d70f9C3e3666C0F0373ee3B5D8D34949d6C5) |
 | TutellusWhitelist | 0x130EfDEb1B1ad62d1DEcD812B80fFD252CE2f95D | [URL](https://rinkeby.etherscan.io/address/0x130EfDEb1B1ad62d1DEcD812B80fFD252CE2f95D) |
