@@ -85,6 +85,7 @@
 | TutellusIDOFactory | 0x23a6c2E4ac83179364d492Fc5bf5AE391a05B3Cf | [URL](https://goerli.etherscan.io/address/0x23a6c2E4ac83179364d492Fc5bf5AE391a05B3Cf) |
 | IDO6 | 0xFC967Cc0eC60BFB9234610984e9a9Da312e26e1f | [URL](https://goerli.etherscan.io/address/0xFC967Cc0eC60BFB9234610984e9a9Da312e26e1f) |
 | IDO7 | 0x140541a4EB3f17c2C756419c5d2A5149b5434bE6 | [URL](https://goerli.etherscan.io/address/0x140541a4EB3f17c2C756419c5d2A5149b5434bE6) |
+| IDO8 | 0x672F4D849Bcbb44170189cAB55fD4114C966532a | [URL](https://goerli.etherscan.io/address/0x672F4D849Bcbb44170189cAB55fD4114C966532a) |
 | TutellusRewardsVaultV2 (Launchpad) | 0xD451458ca5A4081bdB0dfd96D0d99F974fFAc96E | [URL](https://goerli.etherscan.io/address/0xD451458ca5A4081bdB0dfd96D0d99F974fFAc96E) |
 | TutellusWhitelist | 0x7B6e624f144D6fA4792a6FCEc02F33E9E5e3BE27 | [URL](https://goerli.etherscan.io/address/0x7B6e624f144D6fA4792a6FCEc02F33E9E5e3BE27) |
 | Chainlink WBTC price | 0x6a5dd0c541988902E967781Be0F67D77F2232687 | [URL](https://goerli.etherscan.io/address/0x6a5dd0c541988902E967781Be0F67D77F2232687) |
