@@ -33,42 +33,6 @@
 | TutellusRewardsVaultV2 (Launchpad) | 0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24 | [URL](https://polygonscan.com/address/0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24) |
 | TutellusWhitelist | 0x79Bd1CE682b4376Cfb16F6FD896af8837d32a078 | [URL](https://polygonscan.com/address/0x79Bd1CE682b4376Cfb16F6FD896af8837d32a078) |
 
-## Testnet (Rinkeby)
-| Contract | Address | Blockexplorer
-| --- | --- | --- |
-| (TUT) TutellusERC20 | 0x0E06483c44364596e3112390b1105Bb248bc5BCD | [URL](https://rinkeby.etherscan.io/address/0x0E06483c44364596e3112390b1105Bb248bc5BCD) |
-| TutellusManager | 0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45 | [URL](https://rinkeby.etherscan.io/address/0x9b77Cb09d5E61D44fEf00e59Cfcc8Af67DAe9A45) |
-| TutellusEnergy | 0x582C10dAa0ccdF4D536ca39074Cc62E736441AF8 | [URL](https://rinkeby.etherscan.io/address/0x582C10dAa0ccdF4D536ca39074Cc62E736441AF8) |
-| Tutellus721 | 0x452d728BA5A58D0aa8E0e6846d34E46faDb7D1aC | [URL](https://rinkeby.etherscan.io/address/0x452d728BA5A58D0aa8E0e6846d34E46faDb7D1aC) |
-| TutellusClientsVault | 0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23 | [URL](https://rinkeby.etherscan.ioaddress/0x1f358e074e6f5A40aDD369206c2A0ffeCf847f23) |
-| TutellusRewardsVault | 0xA9cc2c221FbbC545328b05E5f6CA1102e00329EB | [URL](https://rinkeby.etherscan.io/address/0xA9cc2c221FbbC545328b05E5f6CA1102e00329EB) |
-| TutellusLaunchpadRewards | 0xF28B74F9F04a06590adb5eC626ea469B6A1EF8B8 | [URL](https://rinkeby.etherscan.io/address/0xF28B74F9F04a06590adb5eC626ea469B6A1EF8B8) |
-| TutellusHoldersVault | 0x1589C183C84c8D61aBD871F184ddfBfaF0c2983E | [URL](https://rinkeby.etherscan.io/address/0x1589C183C84c8D61aBD871F184ddfBfaF0c2983E) |
-| TutellusTreasuryVault | 0xb11BFb4855F47f5e062A6Fb3229091c5a2bfBe7C | [URL](https://rinkeby.etherscan.io/address/0xb11BFb4855F47f5e062A6Fb3229091c5a2bfBe7C) |
-| TutellusTeamVault | 0xEfAe204c41775384c9D59617312A616Eca24d40f | [URL](https://rinkeby.etherscan.io/address/0xEfAe204c41775384c9D59617312A616Eca24d40f) |
-| TutellusStaking | 0x86950F8b1990bE2bb1e7af1d027EFe1af20efCaE | [URL](https://rinkeby.etherscan.io/address/0x86950F8b1990bE2bb1e7af1d027EFe1af20efCaE) |
-| TutellusFarming | 0xD3762d05890D56c8F67242F053a20E7c823e5bfd | [URL](https://rinkeby.etherscan.io/address/0xD3762d05890D56c8F67242F053a20E7c823e5bfd) |
-| WETH | 0xc778417E063141139Fce010982780140Aa0cD5Ab | [URL](https://rinkeby.etherscan.io/address/0xc778417E063141139Fce010982780140Aa0cD5Ab) |
-| Uniswap Pool WETH - TUT | 0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4 | [URL](https://rinkeby.etherscan.io/address/0x2e68E5a7fB1B7e1573659194Cf7B28107D96fFa4) |
-| Uniswap Router | 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D | [URL](https://rinkeby.etherscan.io/address/0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D) |
-| Uniswap Factory | 0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f | [URL](https://rinkeby.etherscan.io/address/0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f) |
-| TutellusFactionManager | 0xE65D1fC537a241Cc4BB453DA64E1A69FEa4996d9 | [URL](https://rinkeby.etherscan.io/address/0xE65D1fC537a241Cc4BB453DA64E1A69FEa4996d9) |
-| TutellusLaunchpadStaking (Nakamotos) | 0x92358d4eaEe6A0ED50d65a95F837a1049e3B3E43 | [URL](https://rinkeby.etherscan.io/address/0x92358d4eaEe6A0ED50d65a95F837a1049e3B3E43) |
-| TutellusLaunchpadFarming (Nakamotos) | 0xD62a2e79D2AFc1E4F9EE6121b2F347D2DfD101b3 | [URL](https://rinkeby.etherscan.io/address/0xD62a2e79D2AFc1E4F9EE6121b2F347D2DfD101b3) |
-| TutellusLaunchpadStaking (Vuterins) | 0xd3a7042D682767134e7c0254ba083d7E48bE24B9 | [URL](https://rinkeby.etherscan.io/address/0xd3a7042D682767134e7c0254ba083d7E48bE24B9) |
-| TutellusLaunchpadFarming (Vuterins) | 0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF | [URL](https://rinkeby.etherscan.io/address/0x49a41028c6Be384bbF3a43880368Cb27eBb9D2FF) |
-| TutellusLaunchpadStaking (Altcoiners) | 0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23 | [URL](https://rinkeby.etherscan.io/address/0xB433b05BE1E3Eb5cA67dB00c019491a81A2AFE23) |
-| TutellusLaunchpadFarming (Altcoiners) | 0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221 | [URL](https://rinkeby.etherscan.io/address/0xac2d1Ab2B4CF0207f68577Db370CdF65acB30221) |
-| TutellusIDOFactory | 0xdf529A0A84Af0889D5afcc8eb7B9C864F4c4A2B8 | [URL](https://rinkeby.etherscan.io/address/0xdf529A0A84Af0889D5afcc8eb7B9C864F4c4A2B8) |
-| IDO1 | 0xAB25CBdD7396Cf0d22Df9180fB83D98ebFDb4CaF | [URL](https://rinkeby.etherscan.io/address/0xAB25CBdD7396Cf0d22Df9180fB83D98ebFDb4CaF) |
-| IDO2 | 0xb2b792f357198d30FA3EA6be200343C4F537Df9d | [URL](https://rinkeby.etherscan.io/address/0xb2b792f357198d30FA3EA6be200343C4F537Df9d) |
-| IDO3 | 0xa761978064b037861DDe469D62B89EB33845f4F0 | [URL](https://rinkeby.etherscan.io/address/0xa761978064b037861DDe469D62B89EB33845f4F0) |
-| IDO4 | 0x5d67be8fE0581b997458A15662869f6d5F5ec34d | [URL](https://rinkeby.etherscan.io/address/0x5d67be8fE0581b997458A15662869f6d5F5ec34d) |
-| IDO (ABI) | 0x6486d7801a2f5dc0945cacfbe09b9b04b7e131ba | [URL](https://rinkeby.etherscan.io/address/0x6486d7801a2f5dc0945cacfbe09b9b04b7e131ba) |
-| TutellusRewardsVaultV2 (Launchpad) | 0xC6a1d70f9C3e3666C0F0373ee3B5D8D34949d6C5 | [URL](https://rinkeby.etherscan.io/address/0xC6a1d70f9C3e3666C0F0373ee3B5D8D34949d6C5) |
-| TutellusWhitelist | 0x130EfDEb1B1ad62d1DEcD812B80fFD252CE2f95D | [URL](https://rinkeby.etherscan.io/address/0x130EfDEb1B1ad62d1DEcD812B80fFD252CE2f95D) |
-
-
 ## Testnet (Goerli)
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
