@@ -66,6 +66,7 @@
 | TutellusRewardsVaultV2 (Launchpad) | 0xD451458ca5A4081bdB0dfd96D0d99F974fFAc96E | [URL](https://goerli.etherscan.io/address/0xD451458ca5A4081bdB0dfd96D0d99F974fFAc96E) |
 | TutellusWhitelist | 0x7B6e624f144D6fA4792a6FCEc02F33E9E5e3BE27 | [URL](https://goerli.etherscan.io/address/0x7B6e624f144D6fA4792a6FCEc02F33E9E5e3BE27) |
 | Chainlink WBTC price | 0x6a5dd0c541988902E967781Be0F67D77F2232687 | [URL](https://goerli.etherscan.io/address/0x6a5dd0c541988902E967781Be0F67D77F2232687) |
+| TutellusStake2LearnFactory | 0xabE52ec5DA34F6a2dF2cFF4519C8CCEECa38A989 | [URL](https://goerli.etherscan.io/address/0xabE52ec5DA34F6a2dF2cFF4519C8CCEECa38A989) |
 
 # RPCs
 
