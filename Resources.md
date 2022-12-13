@@ -41,7 +41,7 @@
 | TutellusManager | 0x0e75e4D2041287813a693971634400EAe765910C | [URL](https://goerli.etherscan.io/address/0x0e75e4D2041287813a693971634400EAe765910C) |
 | TutellusEnergy | 0xd0977Cce3094772297ACB21c41cd44752D7768Ed | [URL](https://goerli.etherscan.io/address/0xd0977Cce3094772297ACB21c41cd44752D7768Ed) |
 | TutellusPOAP | 0x741D2E86B07AE985fCA680017D996b59fF6EeC83 | [URL](https://goerli.etherscan.io/address/0x741D2E86B07AE985fCA680017D996b59fF6EeC83) |
-| TutellusClientsVault | 0x5c8E00e5dCe432B563A54A59DD52d84920bC6Ad7 | [URL](https://goerli.etherscan.ioaddress/0x5c8E00e5dCe432B563A54A59DD52d84920bC6Ad7) |
+| TutellusClientsVaultV2 | 0x6167a919431b9E10a57e9640B31fc1292Bd3987A | [URL](https://goerli.etherscan.io/address/0x6167a919431b9E10a57e9640B31fc1292Bd3987A) |
 | TutellusRewardsVault | 0x83DEaE10817b53dC340710461Ea5117DcDEc5ba5 | [URL](https://goerli.etherscan.io/address/0x83DEaE10817b53dC340710461Ea5117DcDEc5ba5) |
 | TutellusHoldersVault | 0x3238781721EFb96c5A96942Ab4d716Af3D7fd068 | [URL](https://goerli.etherscan.io/address/0x3238781721EFb96c5A96942Ab4d716Af3D7fd068) |
 | TutellusTreasuryVault | 0xd5dBA19b0f5e8a7508391996965650ec557Af5BF | [URL](https://goerli.etherscan.io/address/0xd5dBA19b0f5e8a7508391996965650ec557Af5BF) |
