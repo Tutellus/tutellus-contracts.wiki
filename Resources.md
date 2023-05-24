@@ -69,7 +69,7 @@
 | Chainlink WBTC price | 0x6a5dd0c541988902E967781Be0F67D77F2232687 | [URL](https://goerli.etherscan.io/address/0x6a5dd0c541988902E967781Be0F67D77F2232687) |
 | TutellusStake2LearnFactory | 0x57352B71EDfab37055Fd0dfA03549Cf80593B27D | [URL](https://goerli.etherscan.io/address/0x57352B71EDfab37055Fd0dfA03549Cf80593B27D) |
 | TutellusRewardsVaultV2Supertutellians | 0xCE888df8004a56685ab8782875CE59826462920e | [URL](https://goerli.etherscan.io/address/0xCE888df8004a56685ab8782875CE59826462920e) |
-| Supertutellians | 0xaf0C6307092554cD2E141943FFfbf3Ed2038bF1D | [URL](https://goerli.etherscan.io/address/0xaf0C6307092554cD2E141943FFfbf3Ed2038bF1D) |
+| Supertutellians | 0x525D818bBE58622C36bed7De7Ab797254d84Bd05 | [URL](https://goerli.etherscan.io/address/0x525D818bBE58622C36bed7De7Ab797254d84Bd05) |
 
 # RPCs
 
