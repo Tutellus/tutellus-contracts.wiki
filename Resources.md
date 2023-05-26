@@ -35,6 +35,8 @@
 | TutellusWhitelist | 0x79Bd1CE682b4376Cfb16F6FD896af8837d32a078 | [URL](https://polygonscan.com/address/0x79Bd1CE682b4376Cfb16F6FD896af8837d32a078) |
 | TutellusS2LFactory | 0xFFF77208Db09eff9122a26bfee4E0fe691056d12 | [URL](https://polygonscan.com/address/0xFFF77208Db09eff9122a26bfee4E0fe691056d12) |
 | TutellusRecipient | 0x4497d506F55f42887c97851a4f31c68A0b422D55 | [URL](https://polygonscan.com/address/0x4497d506F55f42887c97851a4f31c68A0b422D55) |
+| SuperTutelliano | 0xabbE263A28C30e4a023867AC5bfAe36dbdd6665E | [URL](https://polygonscan.com/address/0xabbE263A28C30e4a023867AC5bfAe36dbdd6665E) |
+| TutellusRewardsVaultV2Supertutellians | 0x4497d506F55f42887c97851a4f31c68A0b422D55 | [URL](https://polygonscan.com/address/0x4497d506F55f42887c97851a4f31c68A0b422D55) |
 
 ## Testnet (Goerli)
 | Contract | Address | Blockexplorer
