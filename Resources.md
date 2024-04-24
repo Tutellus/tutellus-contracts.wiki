@@ -57,23 +57,22 @@
 | WMATIC | | [URL](https://polygonscan.com/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
 | Sushi Router | 0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008 | [URL](https://polygonscan.com/address/0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008) |
 | Sushi Factory | | [URL](https://polygonscan.com/address/0xc35DADB65012eC5796536bD9864eD8773aBc74C4) |
-| TutellusEnergy | 0x11Ee530F8C67320Fb068D85f546166793c16c3c7 | [URL](https://polygonscan.com/address/0x11Ee530F8C67320Fb068D85f546166793c16c3c7) |
+| TutellusEnergy | 0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b | [URL](https://polygonscan.com/address/0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b) |
 | TutellusPOAP | 0x65B084C289b846B03CF686E7e314E12A690B314B | [URL](https://polygonscan.com/address/0x65B084C289b846B03CF686E7e314E12A690B314B) |
-| TutellusFactionManager | 0xBD54f538f01efAFFe935276655b8860Dd598F4B4 | [URL](https://polygonscan.com/address/0xBD54f538f01efAFFe935276655b8860Dd598F4B4) |
+| TutellusFactionManager | 0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e | [URL](https://polygonscan.com/address/0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e) |
 | TutellusLaunchpadStaking (Nakamotos) | 0x968b874F708e424e4981afB6E79F6b534EE6aCB0 | [URL](https://polygonscan.com/address/0x968b874F708e424e4981afB6E79F6b534EE6aCB0) |
 | TutellusLaunchpadFarming (Nakamotos) | 0xF225F0CC33704923825333d034bDEb9F12Aa29Ec | [URL](https://polygonscan.com/address/0xF225F0CC33704923825333d034bDEb9F12Aa29Ec) |
 | TutellusLaunchpadStaking (Vuterins) | 0xf4355338Fb4F839eA04D934A4526906039AD31Ea | [URL](https://polygonscan.com/address/0xf4355338Fb4F839eA04D934A4526906039AD31Ea) |
 | TutellusLaunchpadFarming (Vuterins) | 0xE448C902B19f19f1854f355c5e0f851A47D5f259 | [URL](https://polygonscan.com/address/0xE448C902B19f19f1854f355c5e0f851A47D5f259) |
 | TutellusLaunchpadStaking (Altcoiners) | 0x27937CE5804Eb054e467B7f2c1386fB4433358Af | [URL](https://polygonscan.com/address/0x27937CE5804Eb054e467B7f2c1386fB4433358Af) |
 | TutellusLaunchpadFarming (Altcoiners) | 0xC1EE0c8eA3761cB86CF7e60cE3a8cfA41C9A3351 | [URL](https://polygonscan.com/address/0xC1EE0c8eA3761cB86CF7e60cE3a8cfA41C9A3351) |
-| TutellusEnergyMultiplierManager | 0x236194575DF44f54e7FBdF2bc3A3F00548C9591e | [URL](https://polygonscan.com/address/0x236194575DF44f54e7FBdF2bc3A3F00548C9591e) |
+| TutellusEnergyMultiplierManager | 0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB | [URL](https://polygonscan.com/address/0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB) |
 | TutellusIDOFactory | 0x80026674515D4c2b232EC2692d33529cCe29F50F | [URL](https://polygonscan.com/address/0x80026674515D4c2b232EC2692d33529cCe29F50F) |
 | TutellusRewardsVaultV2 (Launchpad) | 0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24 | [URL](https://polygonscan.com/address/0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24) |
-| TutellusWhitelist | 0x79Bd1CE682b4376Cfb16F6FD896af8837d32a078 | [URL](https://polygonscan.com/address/0x79Bd1CE682b4376Cfb16F6FD896af8837d32a078) |
+| TutellusWhitelist | 0xbaEa13191bD4D5a4e3521E6Ba1B0Db2742dE3AC6 | [URL](https://polygonscan.com/address/0xbaEa13191bD4D5a4e3521E6Ba1B0Db2742dE3AC6) |
 | TutellusS2LFactory | 0xa1546DE9787d9d28f29F3A2A44999fECf855442D | [URL](https://polygonscan.com/address/0xa1546DE9787d9d28f29F3A2A44999fECf855442D) |
-| TutellusRecipient | | [URL](https://polygonscan.com/address/0x4497d506F55f42887c97851a4f31c68A0b422D55) |
 | SuperTutelliano | 0xA6695958592af1A784f4eC8C7B427E87b538c45a | [URL](https://polygonscan.com/address/0xA6695958592af1A784f4eC8C7B427E87b538c45a) |
-| TutellusRewardsVaultV2Supertutellians | | [URL](https://polygonscan.com/address/0x4497d506F55f42887c97851a4f31c68A0b422D55) |
+| TutellusRewardsVaultV2Supertutellians | 0xf99d171A863502BFbB003A09F141c7DD03781aA6 | [URL](https://polygonscan.com/address/0xf99d171A863502BFbB003A09F141c7DD03781aA6) |
 
 ## Testnet (Goerli)
 | Contract | Address | Blockexplorer
