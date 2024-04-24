@@ -41,38 +41,38 @@
 ## Sepolia
 | Contract | Address | Blockexplorer
 | --- | --- | --- |
-| (TUT) TutellusERC20 | 0x18c7541E6660bA04a19309AeD146ded6afe7B9fF | [URL](https://polygonscan.com/address/0x18c7541E6660bA04a19309AeD146ded6afe7B9fF) |
-| TutellusManager | 0xa5D0A86fBd67166251d33A950c4Beb2683836C24 | [URL](https://polygonscan.com/address/0xa5D0A86fBd67166251d33A950c4Beb2683836C24) |
-| TutellusRoleManager | 0x19b2e35FCC7d6608446F6c26598eeb3724C7Ab1F| [URL](https://polygonscan.com/address/0x19b2e35FCC7d6608446F6c26598eeb3724C7Ab1F) |
-| TutellusDeployer | 0x52b9f4F70f372836D00aBB191EB90301576acd8E  | [URL](https://polygonscan.com/address/0x52b9f4F70f372836D00aBB191EB90301576acd8E) |
-| TutellusClientsVaultV2 | 0xFA9178d48279DA2Ad1Af40DE19A5a75333fe966f | [URL](https://polygonscan.com/address/0xFA9178d48279DA2Ad1Af40DE19A5a75333fe966f) |
-| TutellusRewardsVault | 0xa3b7f9c6b75D4eeDe2aa6f594B55c4b97783c5C9 | [URL](https://polygonscan.com/address/0xa3b7f9c6b75D4eeDe2aa6f594B55c4b97783c5C9) |
-| TutellusHoldersVault | 0x4eD73eAd84b83ec74C86e94Fe4D69aDDbDcC47Ef | [URL](https://polygonscan.com/address/0x4eD73eAd84b83ec74C86e94Fe4D69aDDbDcC47Ef) |
-| TutellusTreasuryVault | 0xB6f71e71b0DA166ce063D6540b4036D3e0C59658| [URL](https://polygonscan.com/address/0xB6f71e71b0DA166ce063D6540b4036D3e0C59658) |
-| TutellusTeamVault | 0x1DCDFC0b9F082cfbB3BcF12F5F2b8784d391020E| [URL](https://polygonscan.com/address/0x1DCDFC0b9F082cfbB3BcF12F5F2b8784d391020E) |
-| TutellusStaking | 0xA1dF3A2da75b0FfceFB41812DD65C50e756bf71A | [URL](https://polygonscan.com/address/0xA1dF3A2da75b0FfceFB41812DD65C50e756bf71A) |
-| TutellusFarming | 0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2 | [URL](https://polygonscan.com/address/0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2) |
-| WBTC | 0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848 | [URL](https://polygonscan.com/address/0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848) |
-| Sushi Pool WBTC - TUT | 0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619 | [URL](https://polygonscan.com/address/0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619) |
-| WMATIC | | [URL](https://polygonscan.com/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
-| Sushi Router | 0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008 | [URL](https://polygonscan.com/address/0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008) |
-| Sushi Factory | | [URL](https://polygonscan.com/address/0xc35DADB65012eC5796536bD9864eD8773aBc74C4) |
-| TutellusEnergy | 0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b | [URL](https://polygonscan.com/address/0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b) |
-| TutellusPOAP | 0x65B084C289b846B03CF686E7e314E12A690B314B | [URL](https://polygonscan.com/address/0x65B084C289b846B03CF686E7e314E12A690B314B) |
-| TutellusFactionManager | 0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e | [URL](https://polygonscan.com/address/0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e) |
-| TutellusLaunchpadStaking (Nakamotos) | 0xafb0e521D4292C18b2c91abEd11AAA412764c6b8 | [URL](https://polygonscan.com/address/0xafb0e521D4292C18b2c91abEd11AAA412764c6b8) |
-| TutellusLaunchpadFarming (Nakamotos) | 0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71 | [URL](https://polygonscan.com/address/0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71) |
-| TutellusLaunchpadStaking (Vuterins) | 0xca80C522e20fd791883FA80884611F9637d90990 | [URL](https://polygonscan.com/address/0xca80C522e20fd791883FA80884611F9637d90990) |
-| TutellusLaunchpadFarming (Vuterins) | 0xb0bD422edbB7C191fBC8a6e0cdb9317e054337cf | [URL](https://polygonscan.com/address/0xb0bD422edbB7C191fBC8a6e0cdb9317e054337cf) |
-| TutellusLaunchpadStaking (Altcoiners) | 0xBa74b11664b1A21caA08594da4Ae13b0Ade0e955 | [URL](https://polygonscan.com/address/0xBa74b11664b1A21caA08594da4Ae13b0Ade0e955) |
-| TutellusLaunchpadFarming (Altcoiners) | 0xAB061590ff81B401738bd5aDB6AAeCFAF014708B | [URL](https://polygonscan.com/address/0xAB061590ff81B401738bd5aDB6AAeCFAF014708B) |
-| TutellusEnergyMultiplierManager | 0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB | [URL](https://polygonscan.com/address/0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB) |
-| TutellusIDOFactory | 0x80026674515D4c2b232EC2692d33529cCe29F50F | [URL](https://polygonscan.com/address/0x80026674515D4c2b232EC2692d33529cCe29F50F) |
-| TutellusRewardsVaultV2 (Launchpad) | 0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24 | [URL](https://polygonscan.com/address/0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24) |
-| TutellusWhitelist | 0xbaEa13191bD4D5a4e3521E6Ba1B0Db2742dE3AC6 | [URL](https://polygonscan.com/address/0xbaEa13191bD4D5a4e3521E6Ba1B0Db2742dE3AC6) |
-| TutellusS2LFactory | 0xa1546DE9787d9d28f29F3A2A44999fECf855442D | [URL](https://polygonscan.com/address/0xa1546DE9787d9d28f29F3A2A44999fECf855442D) |
-| SuperTutelliano | 0xA6695958592af1A784f4eC8C7B427E87b538c45a | [URL](https://polygonscan.com/address/0xA6695958592af1A784f4eC8C7B427E87b538c45a) |
-| TutellusRewardsVaultV2Supertutellians | 0xf99d171A863502BFbB003A09F141c7DD03781aA6 | [URL](https://polygonscan.com/address/0xf99d171A863502BFbB003A09F141c7DD03781aA6) |
+| (TUT) TutellusERC20 | 0x18c7541E6660bA04a19309AeD146ded6afe7B9fF | [URL](https://sepolia.etherscan.io/address/0x18c7541E6660bA04a19309AeD146ded6afe7B9fF) |
+| TutellusManager | 0xa5D0A86fBd67166251d33A950c4Beb2683836C24 | [URL](https://sepolia.etherscan.io/address/0xa5D0A86fBd67166251d33A950c4Beb2683836C24) |
+| TutellusRoleManager | 0x19b2e35FCC7d6608446F6c26598eeb3724C7Ab1F| [URL](https://sepolia.etherscan.io/address/0x19b2e35FCC7d6608446F6c26598eeb3724C7Ab1F) |
+| TutellusDeployer | 0x52b9f4F70f372836D00aBB191EB90301576acd8E  | [URL](https://sepolia.etherscan.io/address/0x52b9f4F70f372836D00aBB191EB90301576acd8E) |
+| TutellusClientsVaultV2 | 0xFA9178d48279DA2Ad1Af40DE19A5a75333fe966f | [URL](https://sepolia.etherscan.io/address/0xFA9178d48279DA2Ad1Af40DE19A5a75333fe966f) |
+| TutellusRewardsVault | 0xa3b7f9c6b75D4eeDe2aa6f594B55c4b97783c5C9 | [URL](https://sepolia.etherscan.io/address/0xa3b7f9c6b75D4eeDe2aa6f594B55c4b97783c5C9) |
+| TutellusHoldersVault | 0x4eD73eAd84b83ec74C86e94Fe4D69aDDbDcC47Ef | [URL](https://sepolia.etherscan.io/address/0x4eD73eAd84b83ec74C86e94Fe4D69aDDbDcC47Ef) |
+| TutellusTreasuryVault | 0xB6f71e71b0DA166ce063D6540b4036D3e0C59658| [URL](https://sepolia.etherscan.io/address/0xB6f71e71b0DA166ce063D6540b4036D3e0C59658) |
+| TutellusTeamVault | 0x1DCDFC0b9F082cfbB3BcF12F5F2b8784d391020E| [URL](https://sepolia.etherscan.io/address/0x1DCDFC0b9F082cfbB3BcF12F5F2b8784d391020E) |
+| TutellusStaking | 0xA1dF3A2da75b0FfceFB41812DD65C50e756bf71A | [URL](https://sepolia.etherscan.io/address/0xA1dF3A2da75b0FfceFB41812DD65C50e756bf71A) |
+| TutellusFarming | 0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2 | [URL](https://sepolia.etherscan.io/address/0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2) |
+| WBTC | 0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848 | [URL](https://sepolia.etherscan.io/address/0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848) |
+| Sushi Pool WBTC - TUT | 0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619 | [URL](https://sepolia.etherscan.io/address/0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619) |
+| WMATIC | | [URL](https://sepolia.etherscan.io/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
+| Sushi Router | 0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008 | [URL](https://sepolia.etherscan.io/address/0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008) |
+| Sushi Factory | | [URL](https://sepolia.etherscan.io/address/0xc35DADB65012eC5796536bD9864eD8773aBc74C4) |
+| TutellusEnergy | 0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b | [URL](https://sepolia.etherscan.io/address/0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b) |
+| TutellusPOAP | 0x65B084C289b846B03CF686E7e314E12A690B314B | [URL](https://sepolia.etherscan.io/address/0x65B084C289b846B03CF686E7e314E12A690B314B) |
+| TutellusFactionManager | 0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e | [URL](https://sepolia.etherscan.io/address/0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e) |
+| TutellusLaunchpadStaking (Nakamotos) | 0xafb0e521D4292C18b2c91abEd11AAA412764c6b8 | [URL](https://sepolia.etherscan.io/address/0xafb0e521D4292C18b2c91abEd11AAA412764c6b8) |
+| TutellusLaunchpadFarming (Nakamotos) | 0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71 | [URL](https://sepolia.etherscan.io/address/0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71) |
+| TutellusLaunchpadStaking (Vuterins) | 0xca80C522e20fd791883FA80884611F9637d90990 | [URL](https://sepolia.etherscan.io/address/0xca80C522e20fd791883FA80884611F9637d90990) |
+| TutellusLaunchpadFarming (Vuterins) | 0xb0bD422edbB7C191fBC8a6e0cdb9317e054337cf | [URL](https://sepolia.etherscan.io/address/0xb0bD422edbB7C191fBC8a6e0cdb9317e054337cf) |
+| TutellusLaunchpadStaking (Altcoiners) | 0xBa74b11664b1A21caA08594da4Ae13b0Ade0e955 | [URL](https://sepolia.etherscan.io/address/0xBa74b11664b1A21caA08594da4Ae13b0Ade0e955) |
+| TutellusLaunchpadFarming (Altcoiners) | 0xAB061590ff81B401738bd5aDB6AAeCFAF014708B | [URL](https://sepolia.etherscan.io/address/0xAB061590ff81B401738bd5aDB6AAeCFAF014708B) |
+| TutellusEnergyMultiplierManager | 0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB | [URL](https://sepolia.etherscan.io/address/0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB) |
+| TutellusIDOFactory | 0x80026674515D4c2b232EC2692d33529cCe29F50F | [URL](https://sepolia.etherscan.io/address/0x80026674515D4c2b232EC2692d33529cCe29F50F) |
+| TutellusRewardsVaultV2 (Launchpad) | 0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24 | [URL](https://sepolia.etherscan.io/address/0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24) |
+| TutellusWhitelist | 0xbaEa13191bD4D5a4e3521E6Ba1B0Db2742dE3AC6 | [URL](https://sepolia.etherscan.io/address/0xbaEa13191bD4D5a4e3521E6Ba1B0Db2742dE3AC6) |
+| TutellusS2LFactory | 0xa1546DE9787d9d28f29F3A2A44999fECf855442D | [URL](https://sepolia.etherscan.io/address/0xa1546DE9787d9d28f29F3A2A44999fECf855442D) |
+| SuperTutelliano | 0xA6695958592af1A784f4eC8C7B427E87b538c45a | [URL](https://sepolia.etherscan.io/address/0xA6695958592af1A784f4eC8C7B427E87b538c45a) |
+| TutellusRewardsVaultV2Supertutellians | 0xf99d171A863502BFbB003A09F141c7DD03781aA6 | [URL](https://sepolia.etherscan.io/address/0xf99d171A863502BFbB003A09F141c7DD03781aA6) |
 
 ## Testnet (Goerli)
 | Contract | Address | Blockexplorer
