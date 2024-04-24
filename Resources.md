@@ -54,11 +54,9 @@
 | TutellusFarming | 0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2 | [URL](https://sepolia.etherscan.io/address/0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2) |
 | WBTC | 0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848 | [URL](https://sepolia.etherscan.io/address/0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848) |
 | Sushi Pool WBTC - TUT | 0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619 | [URL](https://sepolia.etherscan.io/address/0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619) |
-| WMATIC | | [URL](https://sepolia.etherscan.io/address/0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270) |
 | Sushi Router | 0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008 | [URL](https://sepolia.etherscan.io/address/0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008) |
-| Sushi Factory | | [URL](https://sepolia.etherscan.io/address/0xc35DADB65012eC5796536bD9864eD8773aBc74C4) |
 | TutellusEnergy | 0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b | [URL](https://sepolia.etherscan.io/address/0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b) |
-| TutellusPOAP | 0x65B084C289b846B03CF686E7e314E12A690B314B | [URL](https://sepolia.etherscan.io/address/0x65B084C289b846B03CF686E7e314E12A690B314B) |
+| TutellusPOAP | 0xD23A5fDfF05a5f81aA40b36366b83c6FC15b1c3a | [URL](https://sepolia.etherscan.io/address/0xD23A5fDfF05a5f81aA40b36366b83c6FC15b1c3a) |
 | TutellusFactionManager | 0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e | [URL](https://sepolia.etherscan.io/address/0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e) |
 | TutellusLaunchpadStaking (Nakamotos) | 0xafb0e521D4292C18b2c91abEd11AAA412764c6b8 | [URL](https://sepolia.etherscan.io/address/0xafb0e521D4292C18b2c91abEd11AAA412764c6b8) |
 | TutellusLaunchpadFarming (Nakamotos) | 0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71 | [URL](https://sepolia.etherscan.io/address/0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71) |
