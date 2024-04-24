@@ -60,12 +60,12 @@
 | TutellusEnergy | 0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b | [URL](https://polygonscan.com/address/0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b) |
 | TutellusPOAP | 0x65B084C289b846B03CF686E7e314E12A690B314B | [URL](https://polygonscan.com/address/0x65B084C289b846B03CF686E7e314E12A690B314B) |
 | TutellusFactionManager | 0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e | [URL](https://polygonscan.com/address/0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e) |
-| TutellusLaunchpadStaking (Nakamotos) | 0x968b874F708e424e4981afB6E79F6b534EE6aCB0 | [URL](https://polygonscan.com/address/0x968b874F708e424e4981afB6E79F6b534EE6aCB0) |
-| TutellusLaunchpadFarming (Nakamotos) | 0xF225F0CC33704923825333d034bDEb9F12Aa29Ec | [URL](https://polygonscan.com/address/0xF225F0CC33704923825333d034bDEb9F12Aa29Ec) |
-| TutellusLaunchpadStaking (Vuterins) | 0xf4355338Fb4F839eA04D934A4526906039AD31Ea | [URL](https://polygonscan.com/address/0xf4355338Fb4F839eA04D934A4526906039AD31Ea) |
-| TutellusLaunchpadFarming (Vuterins) | 0xE448C902B19f19f1854f355c5e0f851A47D5f259 | [URL](https://polygonscan.com/address/0xE448C902B19f19f1854f355c5e0f851A47D5f259) |
-| TutellusLaunchpadStaking (Altcoiners) | 0x27937CE5804Eb054e467B7f2c1386fB4433358Af | [URL](https://polygonscan.com/address/0x27937CE5804Eb054e467B7f2c1386fB4433358Af) |
-| TutellusLaunchpadFarming (Altcoiners) | 0xC1EE0c8eA3761cB86CF7e60cE3a8cfA41C9A3351 | [URL](https://polygonscan.com/address/0xC1EE0c8eA3761cB86CF7e60cE3a8cfA41C9A3351) |
+| TutellusLaunchpadStaking (Nakamotos) | 0xafb0e521D4292C18b2c91abEd11AAA412764c6b8 | [URL](https://polygonscan.com/address/0xafb0e521D4292C18b2c91abEd11AAA412764c6b8) |
+| TutellusLaunchpadFarming (Nakamotos) | 0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71 | [URL](https://polygonscan.com/address/0xc58e6e503bfe3550802f71a08Dc7aD0003eEFC71) |
+| TutellusLaunchpadStaking (Vuterins) | 0xca80C522e20fd791883FA80884611F9637d90990 | [URL](https://polygonscan.com/address/0xca80C522e20fd791883FA80884611F9637d90990) |
+| TutellusLaunchpadFarming (Vuterins) | 0xb0bD422edbB7C191fBC8a6e0cdb9317e054337cf | [URL](https://polygonscan.com/address/0xb0bD422edbB7C191fBC8a6e0cdb9317e054337cf) |
+| TutellusLaunchpadStaking (Altcoiners) | 0xBa74b11664b1A21caA08594da4Ae13b0Ade0e955 | [URL](https://polygonscan.com/address/0xBa74b11664b1A21caA08594da4Ae13b0Ade0e955) |
+| TutellusLaunchpadFarming (Altcoiners) | 0xAB061590ff81B401738bd5aDB6AAeCFAF014708B | [URL](https://polygonscan.com/address/0xAB061590ff81B401738bd5aDB6AAeCFAF014708B) |
 | TutellusEnergyMultiplierManager | 0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB | [URL](https://polygonscan.com/address/0x6589D41C08Dc6f0f3A68E7523a5E4E8CAd99F8eB) |
 | TutellusIDOFactory | 0x80026674515D4c2b232EC2692d33529cCe29F50F | [URL](https://polygonscan.com/address/0x80026674515D4c2b232EC2692d33529cCe29F50F) |
 | TutellusRewardsVaultV2 (Launchpad) | 0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24 | [URL](https://polygonscan.com/address/0xd1306d5A2A074C3F33E94346d8d3DB05c624EB24) |
