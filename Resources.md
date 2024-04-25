@@ -52,9 +52,13 @@
 | TutellusTeamVault | 0x1DCDFC0b9F082cfbB3BcF12F5F2b8784d391020E| [URL](https://sepolia.etherscan.io/address/0x1DCDFC0b9F082cfbB3BcF12F5F2b8784d391020E) |
 | TutellusStaking | 0xA1dF3A2da75b0FfceFB41812DD65C50e756bf71A | [URL](https://sepolia.etherscan.io/address/0xA1dF3A2da75b0FfceFB41812DD65C50e756bf71A) |
 | TutellusFarming | 0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2 | [URL](https://sepolia.etherscan.io/address/0x71f86c6f7EAA40EEcB079A08A2bbfCDD05B3c7D2) |
-| WBTC | 0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848 | [URL](https://sepolia.etherscan.io/address/0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848) |
+| TOKEN_PAIR_FEED | 0x5741306c21795FdCBb9b265Ea0255F499DFe515C | [URL](https://sepolia.etherscan.io/address/0x5741306c21795FdCBb9b265Ea0255F499DFe515C) |
+| WBTC (TOKEN PAIR) | 0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848 | [URL](https://sepolia.etherscan.io/address/0xf2CdF89965953ee3b64EFA3298ead4Fe237BC848) |
+| USDT | 0x118f6C0090ffd227CbeFE1C6d8A803198c4422F0 | [URL](https://sepolia.etherscan.io/address/0x118f6C0090ffd227CbeFE1C6d8A803198c4422F0) |
+| WETH | 0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9 | [URL](https://sepolia.etherscan.io/address/0x7b79995e5f793A07Bc00c21412e50Ecae098E7f9) |
 | Sushi Pool WBTC - TUT | 0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619 | [URL](https://sepolia.etherscan.io/address/0x8d34F5E8B953A01099a30f59dBB42AD2F6FdD619) |
 | Sushi Router | 0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008 | [URL](https://sepolia.etherscan.io/address/0xC532a74256D3Db42D0Bf7a0400fEFDbad7694008) |
+| Sushi Factory | 0x7E0987E5b3a30e3f2828572Bb659A548460a3003 | [URL](https://sepolia.etherscan.io/address/0x7E0987E5b3a30e3f2828572Bb659A548460a3003) |
 | TutellusEnergy | 0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b | [URL](https://sepolia.etherscan.io/address/0x87f5e3b1ac3Cf88AFcf6f0355e7a0Af9d1F0405b) |
 | TutellusPOAP | 0xD23A5fDfF05a5f81aA40b36366b83c6FC15b1c3a | [URL](https://sepolia.etherscan.io/address/0xD23A5fDfF05a5f81aA40b36366b83c6FC15b1c3a) |
 | TutellusFactionManager | 0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e | [URL](https://sepolia.etherscan.io/address/0xF4e79b283c2CAF95b7E6A77BB04499404eE2f43e) |
